@@ -9,8 +9,11 @@ To write a Python program that defines a **lambda function** which takes two arg
 3. Call the function with the user inputs and print the result.
 
 ## 🧾 Program
-Add code here
+<img width="902" height="343" alt="image" src="https://github.com/user-attachments/assets/e6690974-2b94-4dcc-b2f7-b4fba2cb666b" />
+
 
 ## Output
+<img width="903" height="175" alt="image" src="https://github.com/user-attachments/assets/0c28e599-9809-45a3-9d43-a9af2fc92921" />
 
 ## Result
+Thus the Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum was executed successfully
